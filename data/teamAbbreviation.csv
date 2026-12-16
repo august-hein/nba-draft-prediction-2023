@@ -1,0 +1,7244 @@
+School,Team_abbriviation
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Hartford,UHA
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Savannah State,SST
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. Francis (NY),SFC
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU
+Abilene Christian,ACU
+Air Force,AF
+Akron,AKR
+Alabama,UA
+Alabama A&M,AAMU
+Alabama State,ALAST
+Albany,ALBNY
+Alcorn State,ALCST
+American University,AMERU
+Appalachian State,APPST
+Arizona,ARZ
+Arizona State,ASU
+Arkansas,ARK
+Arkansas State,ARKST
+Arkansas-Pine Bluff,UAPB
+Army West Point,USMA
+Auburn,AUB
+Austin Peay,APSU
+Ball State,BLLST
+Baylor,BAYL
+Bellarmine,BELL
+Belmont,BLMNT
+Bethune-Cookman,BTHCK
+Binghamton,BNGH
+Boise State,BOISE
+Boston College,BOS
+Boston University,BSTN
+Bowling Green,BGSU
+Bradley,BRDLY
+Brigham Young,BYU
+Brown,BRWN
+Bryant,BRYNT
+Bucknell,BUCK
+Buffalo,BUFF
+Butler,BTLR
+Cal Poly,POLY
+Cal State Bakersfield,CSUB
+Cal State Fullerton,CSFUL
+Cal State Northridge,CSUN
+California,Cal
+California Baptist,CALBU
+Campbell,CAM
+Canisius,CAN
+Central Arkansas,UCA
+Central Connecticut State,CCSU
+Central Michigan,CMU
+Charleston,C of C
+Charleston Southern,CHASO
+Charlotte,CHAR
+Chattanooga,CHATT
+Chicago State,CHIST
+Cincinnati,CINCY
+Clemson,CLEM
+Cleveland State,CLEST
+Coastal Carolina,CCU
+Colgate,COLGT
+Colorado,COLO
+Colorado State,COLST
+Columbia,COM
+Coppin State,COPST
+Cornell,COR
+Creighton,CREI
+Dartmouth,DART
+Davidson,DAV
+Dayton,DAY
+Delaware,DEL
+Delaware State,DESU
+Denver,DEN
+DePaul,DEP
+Detroit-Mercy,UDM
+Drake,DRAKE
+Drexel,DREX
+Duke,DUKE
+Duquesne,DUQ
+East Carolina,ECAR
+East Tennessee State,ETSU
+Eastern Illinois,EIU
+Eastern Kentucky,EKU
+Eastern Michigan,EMICH
+Eastern Washington,EWASH
+Elon,ELON
+Evansville,UE
+Fairfield,FAIR
+Fairleigh Dickinson,FDU
+Florida,FLA
+Florida A&M,FAMU
+Florida Atlantic,FAU
+Florida Gulf Coast,FGCU
+Florida International,FIU
+Florida State,FLAST
+Fordham,FORD
+Fort Wayne,IPFW
+Fresno State,FRSNO
+Furman,FRMN
+Gardner-Webb,GWU
+George Mason,GMU
+George Washington,GW
+Georgetown,GTOWN
+Georgia,UGA
+Georgia Southern,GASO
+Georgia State,GAST
+Georgia Tech,GT
+Gonzaga,ZAGS
+Grambling State,GRAMB
+Grand Canyon,GCU
+Green Bay,UWGB
+Hampton,HMPTN
+Harvard,HAR
+Hawaii,HAW
+High Point,HP
+Hofstra,HOF
+Holy Cross,HC
+Houston,U of H
+Houston Christian,HCU
+Howard,HWRD
+Idaho,IDAHO
+Idaho State,IDHST
+Illinois,ILL
+Illinois State,ILLST
+Illinois-Chicago,UIC
+Incarnate Word,UIW
+Indiana,IU
+Indiana State,INDST
+Iona,IONA
+Iowa,IOWA
+Iowa State,IWAST
+IUPUI,IUPUI
+Jackson State,JKSN
+Jacksonville,JAC
+Jacksonville State,JKSNV
+James Madison,JMU
+Kansas,KU
+Kansas State,KSU
+Kennesaw State,KENN
+Kent State,KENT
+Kentucky,UK
+La Salle,LASAL
+Lafayette,LAFAY
+Lamar,LAMAR
+Le Moyne,MOYNE
+Lehigh,LEHI
+Liberty,LBRTY
+Lindenwood,LIND
+Lipscomb,LIP
+Little Rock,UALR
+Long Beach State,LBSU
+Long Island,LIU
+Longwood,LONG
+Louisiana,LA
+Louisiana Tech,LATCH
+Louisiana-Monroe,ULM
+Louisville,LVILL
+Loyola (IL),L-IL
+Loyola (MD),L-MD
+Loyola Marymount,LOYMR
+LSU,LSU
+Maine,MAINE
+Manhattan,MAN
+Marist,MRST
+Marquette,MARQ
+Marshall,MARSH
+Maryland,UMD
+Maryland-Eastern Shore,UMES
+Massachusetts,UMass
+McNeese State,MCNST
+Memphis,MEMP
+Mercer,MER
+Merrimack College,MERRI
+Miami (FL),UMFL
+Miami (OH),MIAMI
+Michigan,MICH
+Michigan State,MCHST
+Middle Tennessee State,MTSU
+Milwaukee,UWM
+Minnesota,MINN
+Mississippi State,MISST
+Mississippi Valley State,MVSU
+Missouri,MZZOU
+Missouri State,MZZST
+Monmouth,MONM
+Montana,MONT
+Montana State,MTSTU
+Morehead State,MRHD
+Morgan State,MORST
+Mount St. Mary's,MSMU
+Murray State,MRRY
+N.J.I.T.,NJIT
+Navy,USNA
+NC State,NCST
+Nebraska,UNL
+Nevada,UNR
+New Hampshire,NEWHA
+New Mexico,UNM
+New Mexico State,NMSU
+New Orleans,NEWOR
+Niagara,NIAG
+Nicholls State,NICH
+Norfolk State,NORF
+North Alabama,UNA
+North Carolina,UNC
+North Carolina A&T,NC A&T
+North Carolina Central,NCCU
+North Dakota,UND
+North Dakota State,NDSU
+North Florida,UNF
+North Texas,UNT
+Northeastern,NEU
+Northern Arizona,NAU
+Northern Colorado,NOCOL
+Northern Illinois,NIU
+Northern Iowa,UNI
+Northern Kentucky,NKU
+Northwestern,NWU
+Northwestern State,NSU
+Notre Dame,ND
+Oakland,OAKL
+Ohio,OHIO
+Ohio State,OSU
+Oklahoma,OKLA
+Oklahoma State,OKST
+Old Dominion,ODU
+Ole Miss,MISS
+Omaha,OMAHA
+Oral Roberts,ORU
+Oregon,OREG
+Oregon State,ORST
+Pacific,PACI
+Penn State,PENST
+Pennsylvania,PENN
+Pepperdine,PEPP
+Pittsburgh,PITT
+Portland,UP
+Portland State,PORTL
+Prairie View A&M,PVAMU
+Presbyterian,PRSBY
+Princeton,PRIN
+Providence,PROV
+Purdue,PURD
+Queens University,QUC
+Quinnipiac,QUIN
+Radford,RADF
+Rhode Island,URI
+Rice,RICE
+Richmond,RICH
+Rider,RIDER
+Robert Morris,RMU
+Rutgers,RUTG
+Sacramento State,CSUS
+Sacred Heart,HEART
+Saint Joseph's,STJOE
+Saint Louis,STLOU
+Saint Mary's,STMRY
+Saint Peter's,STPC
+Sam Houston State,SHSU
+Samford,SAMF
+San Diego,SAND
+San Diego State,SDSU
+San Francisco,SANFR
+San Jose State,SJSU
+Santa Clara,SCU
+Seattle,SEA
+Seton Hall,SETON
+Siena,SIENA
+SIU-Edwardsville,SIUE
+South Alabama,USA
+South Carolina,SOCAR
+South Carolina State,SCSU
+South Dakota,SODAK
+South Dakota State,SDKSU
+South Florida,USOFL
+Southeast Missouri State,SEMO
+Southeastern Louisiana,SELU
+Southern,SUBR
+Southern Illinois,SOILL
+Southern Indiana,USI
+Southern Methodist,SMU
+Southern Mississippi,SOMIS
+Southern Utah,SUU
+St. Bonaventure,STBN
+St. Francis (PA),STFPA
+St. John's,STJ
+St. Thomas-Minnesota,STTOM
+Stanford,STAN
+Stephen F. Austin,SFA
+Stetson,STET
+Stonehill,STONE
+Stony Brook,SB
+Syracuse,SYRA
+Tarleton State,TARST
+TCU,TCU
+Temple,TEM
+Tennessee,TENN
+Tennessee State,TNST
+Tennessee Tech,TNTCH
+Tennessee-Martin,UTM
+Texas,TEXAS
+Texas A&M,TAMU
+Texas A&M Commerce,TAMUC
+Texas A&M-CC,TAMU-CC
+Texas Southern,TEXSO
+Texas State,TXST
+Texas Tech,TXTCH
+Texas-Arlington,UTA
+Texas-RGV,UTRGV
+Texas-San Antonio,UTSA
+The Citadel,CTDL
+Toledo,U of T
+Towson,TOWS
+Troy,TROY
+Tulane,TULAN
+Tulsa,TULSA
+UAB,UAB
+UC Davis,UCD
+UC Irvine,UCI
+UC Riverside,UCR
+UC San Diego,UCSD
+UC Santa Barbara,UCSB
+UCF,UCF
+UCLA,UCLA
+UConn,UConn
+UMass Lowell,UML
+UMBC,UMBC
+UMKC,UMKC
+UNC Asheville,UNCA
+UNC Greensboro,UNCG
+UNC Wilmington,UNCW
+UNLV,UNLV
+USC,USC
+USC Upstate,USCU
+Utah,U of U
+Utah State,USU
+Utah Tech,UTECH
+Utah Valley,UVU
+UTEP,UTEP
+Valparaiso,VAL
+Vanderbilt,VANDY
+VCU,VCU
+Vermont,UVM
+Villanova,VILL
+Virginia,UVA
+Virginia Military,VMI
+Virginia Tech,VT
+Wagner,WAGNR
+Wake Forest,WF
+Washington,UWASH
+Washington State,WSU
+Weber State,WEBER
+West Virginia,WVU
+Western Carolina,WCU
+Western Illinois,WIU
+Western Kentucky,WKU
+Western Michigan,WMY
+Wichita State,WICHI
+William & Mary,W&M
+Winthrop,WIN
+Wisconsin,UWISC
+Wofford,WOFF
+Wright State,WRST
+Wyoming,UWYOM
+Xavier,XAV
+Yale,YALE
+Youngstown State,YSU

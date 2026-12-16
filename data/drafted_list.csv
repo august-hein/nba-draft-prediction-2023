@@ -1,0 +1,656 @@
+Pick,Player,Team,Pos,WT,Age,YOS,Pre-Draft Team,Class,Nationality,Year
+1,Anthony Bennett,CLE,PF,245,20,4,UNLV,Fr *,Canada,2013
+2,Victor Oladipo,ORL,G,213,21,10,Indiana,Jr *,United States,2013
+3,Otto Porter,WAS,SF,230,20,10,Georgetown,So *,United States,2013
+4,Cody Zeller,CHA,F,240,20,10,Indiana,So *,United States,2013
+5,Alex Len,PHX,C,250,20,10,Maryland,So *,Ukraine,2013
+6,Nerlens Noel,NOP,FC,220,19,10,Kentucky,Fr *,United States,2013
+7,Ben McLemore,SAC,SG,195,20,9,Kansas,Fr *,United States,2013
+8,Kentavious Caldwell-Pope,DET,SG,204,20,10,Georgia,So *,United States,2013
+9,Trey Burke,MIN,G,185,20,9,Michigan,So *,United States,2013
+10,C.J. McCollum,POR,G,190,21,10,Lehigh,Sr,United States,2013
+11,Michael Carter-Williams,PHL,PG,190,21,10,Syracuse,So *,United States,2013
+12,Steven Adams,OKC,C,265,19,10,Pittsburgh,Fr *,New Zealand,2013
+13,Kelly Olynyk,DAL,C,240,22,10,Gonzaga,Jr *,Canada,2013
+14,Shabazz Muhammad,UTH,GF,225,20,5,UCLA,Fr *,United States,2013
+15,Giannis Antetokounmpo,MIL,F,243,18,10,Filathlitikos Div II Greece (Greece),1994 DOB *,Greece / Nigeria,2013
+16,Lucas Nogueira,BOS,C,241,20,4,Movistar Estudiantes (Spain),1992 DOB *,Brazil,2013
+17,Dennis Schroder,ATL,PG,175,19,10,Basketball Lowen Braunschweig (Germany),1993 DOB *,Germany,2013
+18,Shane Larkin,ATL,PG,175,20,4,Miami (FL),So *,United States / Turkey,2013
+19,Sergey Karasev,CLE,SF,213,19,3,Zenit Saint Petersburg (Russia),1993 DOB *,Russia,2013
+20,Tony Snell,CHI,G,213,21,9,New Mexico,Jr *,United States,2013
+21,Gorgui Dieng,UTH,FC,250,23,10,Louisville,Jr *,Senegal,2013
+22,Mason Plumlee,BRK,PF,254,23,10,Duke,Sr,United States,2013
+23,Solomon Hill,IND,SF,226,22,9,Arizona,Sr,United States,2013
+24,Tim Hardaway Jr.,NYK,SG,205,21,10,Michigan,Jr *,United States,2013
+25,Reggie Bullock,LAC,SG,205,22,10,North Carolina,Jr *,United States,2013
+26,Andre Roberson,MIN,SG,210,21,8,Colorado,Jr *,United States,2013
+27,Rudy Gobert,DEN,C,258,21,10,Cholet Basket (France),1992 DOB *,France,2013
+28,Livio Jean-Charles,SAN,SF,230,19,0,ASVEL Basket (France),1993 DOB *,France,2013
+29,Archie Goodwin,OKC,G,205,18,4,Kentucky,Fr *,United States,2013
+30,Nemanja Nedovic,PHX,SG,192,22,2,Lietuvos Rytas (Lithuania),1991 DOB,Serbia,2013
+31,Allen Crabbe,CLE,SG,212,21,7,California,Jr *,United States,2013
+32,Alex Abrines,OKC,GF,190,19,3,Barca (Spain),1993 DOB *,Spain,2013
+33,Carrick Felix,CLE,SF,200,22,2,Arizona State,Sr,United States,2013
+34,Isaiah Canaan,HOU,G,200,22,6,Murray State,Sr,United States,2013
+35,Glen Rice,PHL,GF,206,22,2,Rio Grande Valley Vipers,1991 DOB,United States,2013
+36,Ray McCallum,SAC,PG,191,22,4,Detroit-Mercy,Jr *,United States,2013
+37,Tony Mitchell,DET,F,240,21,2,North Texas,So *,United States,2013
+38,Nate Wolters,WAS,PG,190,22,3,South Dakota State,Sr,United States,2013
+39,Jeff Withey,POR,C,230,23,5,Kansas,Sr,United States,2013
+40,Grant Jerrett,POR,PF,232,19,2,Arizona,Fr *,United States,2013
+41,Jamaal Franklin,MEM,G,190,21,2,San Diego State,Jr *,United States,2013
+42,Pierre Jackson,PHL,PG,180,21,1,Baylor,Sr,United States,2013
+43,Ricky Ledo,MIL,GF,197,20,2,Providence,Fr *,United States,2013
+44,Mike Muscala,DAL,FC,240,21,10,Bucknell,Sr,United States,2013
+45,Marko Todorovic,POR,C,240,21,0,FC Barcelona II (Spain),1992 DOB *,Montenegro,2013
+46,Erick Green,UTH,G,178,22,2,Virginia Tech,Sr,United States,2013
+47,Raulzinho Neto,ATL,PG,180,21,8,Acunsa GBC (Spain),1992 DOB *,Brazil,2013
+48,Ryan Kelly,LAL,PF,230,22,4,Duke,Sr,United States,2013
+49,Erik Murphy,CHI,FC,240,22,1,Florida,Sr,United States / Finland,2013
+50,James Ennis,ATL,GF,215,22,8,Long Beach State,Sr,United States,2013
+51,Romero Osby,ORL,PF,240,23,0,Oklahoma,Sr,United States,2013
+52,Lorenzo Brown,MIN,SG,189,22,5,NC State,Jr *,United States / Spain,2013
+53,Colton Iverson,IND,FC,255,23,0,Colorado State,Sr,United States,2013
+54,Arsalan Kazemi,WAS,F,226,23,0,Oregon,Sr,Iran,2013
+55,Joffrey Lauvergne,MEM,PF,260,21,4,KK Partizan (Serbia),1991 DOB,France,2013
+56,Peyton Siva,DET,PG,185,22,1,Louisville,Sr,United States,2013
+57,Alex Oriakhi,PHX,PF,255,23,0,Missouri,Sr,United States,2013
+58,Deshaun Thomas,SAN,F,220,21,0,Ohio State,Jr *,United States,2013
+59,Bojan Dubljevic,MIN,FC,242,21,0,Valencia Basket (Spain),1991 DOB,Montenegro,2013
+60,Janis Timma,MEM,SF,226,20,0,BK Ventspils (Latvia),1992 DOB *,Latvia,2013
+1,Andrew Wiggins,CLE,F,197,19,9,Kansas,Fr *,Canada,2014
+2,Jabari Parker,MIL,F,245,19,8,Duke,Fr *,United States,2014
+3,Joel Embiid,PHL,C,280,20,9,Kansas,Fr *,Cameroon,2014
+4,Aaron Gordon,ORL,F,235,18,9,Arizona,Fr *,United States,2014
+5,Dante Exum,UTH,PG,214,18,7,Australian Institute of Sport (Australian Capital Territory),1995 DOB *,Australia,2014
+6,Marcus Smart,BOS,PG,220,20,9,Oklahoma State,So *,United States,2014
+7,Julius Randle,LAL,PF,250,19,9,Kentucky,Fr *,United States,2014
+8,Nik Stauskas,SAC,SG,205,20,6,Michigan,So *,Canada,2014
+9,Noah Vonleh,CHA,FC,257,18,8,Indiana,Fr *,United States,2014
+10,Elfrid Payton,PHL,G,195,20,8,Louisiana,Jr *,United States,2014
+11,Doug McDermott,DEN,F,225,22,9,Creighton,Sr,United States,2014
+12,Dario Saric,ORL,SF,225,20,7,KK Cibona (Croatia),1994 DOB *,Croatia,2014
+13,Zach LaVine,MIN,SG,200,19,9,UCLA,Fr *,United States,2014
+14,T.J. Warren,PHX,F,220,20,9,NC State,So *,United States,2014
+15,Adreian Payne,ATL,C,237,23,4,Michigan State,Sr,United States,2014
+16,Jusuf Nurkic,CHI,FC,290,19,9,Cedevita (Croatia),1994 DOB *,Bosnia and Herzegovina,2014
+17,James Young,BOS,SG,215,18,4,Kentucky,Fr *,United States,2014
+18,Tyler Ennis,PHX,PG,182,19,4,Syracuse,Fr *,Canada,2014
+19,Gary Harris,CHI,SG,210,19,9,Michigan State,So *,United States,2014
+20,Bruno Caboclo,TOR,PF,218,18,7,Pinheiros/Sky (Brazil),1995 DOB *,Brazil,2014
+21,Mitch McGary,OKC,C,255,22,2,Michigan,So *,United States,2014
+22,Jordan Adams,MEM,SG,209,19,2,UCLA,So *,United States,2014
+23,Rodney Hood,UTH,F,205,21,8,Duke,So *,United States,2014
+24,Shabazz Napier,CHA,PG,180,22,6,UConn,Sr,United States / Puerto Rico,2014
+25,Clint Capela,HOU,PF,256,20,9,Chalon-Sur-Saone (France),1994 DOB *,Switzerland,2014
+26,P.J. Hairston,MIA,SG,230,21,2,Texas Legends,1992 DOB *,United States,2014
+27,Bogdan Bogdanovic,PHX,SG,225,21,6,KK Partizan (Serbia),1992 DOB,Serbia,2014
+28,C.J. Wilcox,LAC,SG,201,23,3,Washington,Sr,United States,2014
+29,Josh Huestis,OKC,SF,230,22,3,Stanford,Sr,United States,2014
+30,Kyle Anderson,SAN,PF,230,20,9,UCLA,So *,United States / China,2014
+31,Damien Inglis,MIL,PF,246,19,2,Chorale Roanne Basket (France),1995 DOB *,France,2014
+32,K.J. McDaniels,PHL,GF,205,21,4,Clemson,Jr *,United States,2014
+33,Joe Harris,CLE,SG,220,22,9,Virginia,Sr,United States,2014
+34,Cleanthony Early,NYK,F,210,23,2,Wichita State,Sr,United States,2014
+35,Jarnell Stokes,UTH,FC,260,20,4,Tennessee,Jr *,United States,2014
+36,Johnny O'Bryant,MIL,FC,257,21,4,LSU,Jr *,United States,2014
+37,DeAndre Daniels,TOR,SF,196,22,0,UConn,Jr *,United States,2014
+38,Spencer Dinwiddie,DET,PG,215,21,9,Colorado,Jr *,United States,2014
+39,Jerami Grant,PHL,F,210,20,9,Syracuse,So *,United States,2014
+40,Glenn Robinson,MIN,SF,222,20,7,Michigan,So *,United States,2014
+41,Nikola Jokic,DEN,C,284,19,8,KK Mega Bemax (Serbia),1995 DOB *,Serbia,2014
+42,Nick Johnson,HOU,SG,200,21,1,Arizona,Jr *,United States,2014
+43,Edy Tavares,ATL,C,265,22,2,Gran Canaria (Spain),1992 DOB,Cape Verde,2014
+44,Markel Brown,MIN,SG,190,22,3,Oklahoma State,Sr,United States,2014
+45,Dwight Powell,CHA,PF,240,22,9,Stanford,Sr,Canada,2014
+46,Jordan Clarkson,WAS,G,194,22,9,Missouri,Jr *,United States / Philippines,2014
+47,Russ Smith,PHL,G,165,23,2,Louisville,Sr,United States,2014
+48,Lamar Patterson,MIL,F,225,22,2,Pittsburgh,Sr,United States,2014
+49,Cameron Bairstow,CHI,F,250,23,2,New Mexico,Sr,Australia,2014
+50,Alec Brown,PHX,C,235,21,0,Green Bay,Sr,United States,2014
+51,Thanasis Antetokounmpo,NYK,SF,219,21,5,Delaware 87ers,1992 DOB,Greece / Nigeria,2014
+52,Vasilije Micic,PHL,PG,188,20,0,KK Mega Bemax (Serbia),1994 DOB *,Serbia,2014
+53,Alessandro Gentile,MIN,SF,228,21,0,AX Armani Exchange Milan (Italy),1992 DOB,Italy,2014
+54,Nemanja Dangubic,PHL,SF,176,21,0,KK Mega Bemax (Serbia),1993 DOB *,Serbia,2014
+55,Semaj Christon,MIA,PG,190,21,1,Xavier,So *,United States,2014
+56,Devyn Marble,DEN,GF,192,21,2,Iowa,Sr,United States,2014
+57,Louis Labeyrie,IND,PF,200,22,0,Boulogne-Levallois (France),1992 DOB,France,2014
+58,Jordan McRae,SAN,G,179,23,4,Tennessee,Sr,United States,2014
+59,Xavier Thames,TOR,G,187,23,0,San Diego State,Sr,United States,2014
+60,Cory Jefferson,SAN,PF,215,23,2,Baylor,Sr,United States,2014
+1,Karl-Anthony Towns,MIN,C,248,19,8,Kentucky,Fr *,United States / Dominican Republic,2015
+2,D'Angelo Russell,LAL,SG,193,19,8,Ohio State,Fr *,United States,2015
+3,Jahlil Okafor,PHL,C,275,19,6,Duke,Fr *,United States / Nigeria,2015
+4,Kristaps Porzingis,NYK,FC,240,19,8,Coosur Real Betis (Spain),1995 DOB *,Latvia,2015
+5,Mario Hezonja,ORL,SG,220,20,5,FC Barcelona II (Spain),1995 DOB *,Croatia,2015
+6,Willie Cauley-Stein,SAC,C,240,21,8,Kentucky,Jr *,United States,2015
+7,Emmanuel Mudiay,DEN,SG,200,19,6,Guangzhou Loong Lions (China),1996 DOB,United States / Democratic Republic of the Congo,2015
+8,Stanley Johnson,DET,G,242,19,8,Arizona,Fr *,United States,2015
+9,Frank Kaminsky,CHA,F,242,22,8,Wisconsin,Sr,United States,2015
+10,Justise Winslow,MIA,SF,222,19,8,Duke,Fr *,United States,2015
+11,Myles Turner,IND,FC,250,19,8,Texas,Fr *,United States,2015
+12,Trey Lyles,UTH,SF,234,19,8,Kentucky,Fr *,Canada / United States,2015
+13,Devin Booker,PHX,SG,206,18,8,Kentucky,Fr *,United States,2015
+14,Cameron Payne,OKC,G,183,20,8,Murray State,So *,United States,2015
+15,"Kelly Oubre, Jr.",ATL,SF,203,19,8,Kansas,Fr *,United States,2015
+16,Terry Rozier,BOS,G,190,21,8,Louisville,So *,United States,2015
+17,Rashad Vaughn,MIL,SF,210,18,3,UNLV,Fr *,United States,2015
+18,Sam Dekker,HOU,SF,230,21,5,Wisconsin,Jr *,United States,2015
+19,Jerian Grant,WAS,SG,198,22,4,Notre Dame,Sr,United States,2015
+20,Delon Wright,TOR,G,185,23,8,Utah,Sr,United States,2015
+21,Justin Anderson,DAL,F,230,21,6,Virginia,Jr *,United States,2015
+22,Bobby Portis,CHI,PF,250,20,8,Arkansas,So *,United States,2015
+23,Rondae Hollis-Jefferson,POR,SF,217,20,6,Arizona,So *,United States / Jordan,2015
+24,Tyus Jones,CLE,PG,196,19,8,Duke,Fr *,United States,2015
+25,Jarell Martin,MEM,F,239,21,4,LSU,So *,United States,2015
+26,Nikola Milutinov,SAN,C,220,20,0,KK Partizan (Serbia),1994 DOB *,Serbia,2015
+27,"Larry Nance, Jr.",LAL,SF,245,22,8,Wyoming,Sr,United States,2015
+28,R.J. Hunter,BOS,G,185,21,4,Georgia State,Jr *,United States,2015
+29,Chris McCullough,BRK,PF,200,20,3,Syracuse,Fr *,United States,2015
+30,Kevon Looney,GOS,PF,222,19,8,UCLA,Fr *,United States,2015
+31,Cedi Osman,MIN,GF,230,20,6,Anadolu Efes (Turkey),1995 DOB *,North Macedonia / Turkey,2015
+32,Montrezl Harrell,HOU,F,240,21,8,Louisville,Jr *,United States,2015
+33,Jordan Mickey,BOS,PF,235,20,3,LSU,So *,United States,2015
+34,Anthony Brown,LAL,GF,225,22,3,Stanford,Sr,United States,2015
+35,Willy Hernangomez,PHL,C,250,21,7,Cajasol Seville U18 (Spain),1994 DOB *,Spain,2015
+37,Richaun Holmes,PHL,F,235,21,8,Bowling Green,Sr,United States,2015
+38,Darrun Hilliard,DET,SG,220,22,3,Villanova,Sr,United States,2015
+39,Juan Vaulet,CHA,F,200,19,0,Weber Bahia Estudiantes (Argentina),1996 DOB *,Argentina,2015
+40,Josh Richardson,MIA,G,200,21,8,Tennessee,Sr,United States,2015
+41,Pat Connaughton,BRK,SF,209,22,8,Notre Dame,Sr,United States,2015
+42,Olivier Hanlan,UTH,G,190,22,0,Boston College,Jr *,Canada,2015
+43,Joe Young,IND,G,180,22,3,Oregon,Sr,United States,2015
+44,Andrew Harrison,PHX,G,210,20,3,Kentucky,So *,United States,2015
+45,Marcus Thornton,BOS,G,190,22,1,William & Mary,Sr,United States,2015
+46,Norman Powell,MIL,SG,215,22,8,UCLA,Sr,United States,2015
+47,Arturas Gudaitis,PHL,C,254,22,0,Zalgiris (Lithuania),1993 DOB,Lithuania,2015
+48,Dakari Johnson,OKC,C,255,19,1,Kentucky,So *,United States,2015
+49,Aaron White,WAS,F,220,22,0,Iowa,Sr,United States,2015
+50,Marcus Eriksson,ATL,GF,178,21,0,BAXI Manresa (Spain),1993 DOB,Sweden,2015
+51,Tyler Harvey,ORL,G,185,21,0,Eastern Washington,Jr *,United States,2015
+52,Satnam Singh,DAL,C,290,19,0,,1995 DOB *,India,2015
+53,Dom Pointer,CLE,SF,200,23,1,St. John's,Sr,United States,2015
+54,Daniel Diez,UTH,SF,216,22,0,Acunsa GBC (Spain),1993 DOB,Spain,2015
+55,Cady Lalanne,SAN,FC,242,23,0,Massachusetts,Sr,Haiti,2015
+56,Branden Dawson,NOP,F,230,22,1,Michigan State,Sr,United States,2015
+57,Nikola Radicevic,DEN,PG,200,21,0,Coosur Real Betis (Spain),1994 DOB *,Serbia,2015
+58,J.P. Tokoto,PHL,GF,200,21,0,North Carolina,Jr *,United States / Cameroon,2015
+59,Dimitrios Agravanis,ATL,F,210,20,0,Olympiacos (Greece),1994 DOB *,Greece,2015
+60,Luka Mitrovic,PHL,PF,200,22,0,KK Crvena Zvezda (Serbia),1993 DOB,Serbia,2015
+1,Ben Simmons,PHL,PF,240,19,7,LSU,Fr *,Australia,2016
+2,Brandon Ingram,LAL,SF,190,18,7,Duke,Fr *,United States,2016
+3,Jaylen Brown,BOS,SF,223,19,7,California,Fr *,United States,2016
+4,Dragan Bender,PHX,PF,235,18,4,Maccabi FOX Tel Aviv (Israel),1997 DOB *,Bosnia and Herzegovina / Croatia,2016
+5,Kris Dunn,MIN,SG,205,22,7,Providence,Jr *,United States,2016
+6,Buddy Hield,NOP,G,220,23,7,Oklahoma,Sr,Bahamas,2016
+7,Jamal Murray,DEN,SG,215,19,7,Kentucky,Fr *,Canada,2016
+8,Marquese Chriss,SAC,PF,240,18,6,Washington,Fr *,United States,2016
+9,Jakob Poeltl,TOR,C,260,20,7,Utah,So *,Austria,2016
+10,Thon Maker,MIL,C,221,19,5,Athlete Institute Prep (Ontario),1997 DOB *,South Sudan / Australia,2016
+11,Domantas Sabonis,ORL,PF,240,20,7,Gonzaga,So *,United States / Lithuania,2016
+12,Taurean Prince,UTH,F,218,22,7,Baylor,Sr,United States,2016
+13,George Papagiannis,PHX,C,275,18,2,Panathinaikos (Greece),1997 DOB *,Greece,2016
+14,Denzel Valentine,CHI,F,220,22,6,Michigan State,Sr,United States,2016
+15,Juancho Hernangomez,DEN,F,215,20,7,Movistar Estudiantes (Spain),1995 DOB *,Spain,2016
+16,Guerschon Yabusele,BOS,PF,260,20,2,Rouen Metropole Basket (France),1995 DOB *,France,2016
+17,Wade Baldwin IV,MEM,G,220,20,3,Vanderbilt,So *,United States,2016
+18,Henry Ellenson,DET,PF,240,19,5,Marquette,Fr *,United States,2016
+19,Malik Beasley,DEN,SG,187,19,7,Florida State,Fr *,United States,2016
+20,Caris LeVert,IND,G,205,21,7,Michigan,Sr,United States,2016
+21,DeAndre' Bembry,ATL,GF,210,21,6,Saint Joseph's,Jr *,United States,2016
+22,Malachi Richardson,CHA,SF,205,20,3,Syracuse,Fr *,United States,2016
+23,Ante Zizic,BOS,C,254,19,3,KK Cibona (Croatia),1997 DOB *,Croatia,2016
+24,Timothe Luwawu-Cabarrot,PHL,F,210,21,6,KK Mega Bemax (Serbia),1995 DOB *,France,2016
+25,Brice Johnson,LAC,PF,230,21,2,North Carolina,Sr,United States,2016
+26,Furkan Korkmaz,PHL,SG,202,18,6,Anadolu Efes (Turkey),1997 DOB *,Turkey,2016
+27,Pascal Siakam,TOR,F,245,22,7,New Mexico State,So *,Cameroon,2016
+28,Skal Labissiere,PHX,C,235,20,4,Kentucky,Fr *,Haiti,2016
+29,Dejounte Murray,SAN,SG,180,19,7,Washington,Fr *,United States,2016
+30,Damian Jones,GOS,PF,245,20,7,Vanderbilt,Jr *,United States,2016
+31,Deyonta Davis,BOS,PF,237,19,3,Michigan State,Fr *,United States,2016
+32,Ivica Zubac,LAL,C,240,19,7,KK Mega Bemax (Serbia),1997 DOB *,Bosnia and Herzegovina / Croatia,2016
+33,Cheick Diallo,LAC,PF,219,19,5,Kansas,Fr *,Mali,2016
+34,Tyler Ulis,PHX,PG,149,20,3,Kentucky,So *,United States,2016
+35,Rade Zagorac,BOS,SF,205,20,0,KK Mega Bemax (Serbia),1995 DOB *,Serbia,2016
+36,Malcolm Brogdon,MIL,SG,229,23,7,Virginia,Sr,United States,2016
+37,Chinanu Onuaku,HOU,C,250,19,2,Louisville,So *,United States,2016
+38,Patrick McCaw,MIL,G,181,20,5,UNLV,So *,United States,2016
+39,David Michineau,NOP,PG,180,22,0,Chalon-Sur-Saone (France),1994 DOB,France,2016
+40,Diamond Stone,NOP,C,255,19,1,Maryland,Fr *,United States,2016
+41,Stephen Zimmerman,ORL,C,240,19,1,UNLV,Fr *,United States,2016
+42,Isaiah Whitehead,UTH,SG,213,21,3,Seton Hall,So *,United States,2016
+43,Zhou Qi,HOU,C,210,20,2,Xinjiang Guanghui (China),1996 DOB *,China,2016
+44,Isaia Cordinier,ATL,G,197,19,0,Denain ASC Voltaire (France),1996 DOB *,France,2016
+45,Demetrius Jackson,BOS,G,200,21,3,Notre Dame,Jr *,United States,2016
+46,A.J. Hammons,DAL,C,250,23,2,Purdue,Sr,United States,2016
+47,Jake Layman,ORL,SF,209,22,6,Maryland,Sr,United States,2016
+48,Paul Zipser,CHI,F,226,22,2,Next Generation Team Munich (Germany),1994 DOB,Germany,2016
+49,Michael Patrick Gbinije,DET,SF,200,24,1,Syracuse,Sr,United States / Nigeria,2016
+50,Georges Niang,IND,F,230,23,7,Iowa State,Sr,United States,2016
+51,Ben Bentil,BOS,F,235,21,1,Providence,So *,Ghana / United States,2016
+52,Joel Bolomboy,UTH,FC,235,22,2,Weber State,Sr,United States / Russia,2016
+53,Petr Cornelie,DEN,C,220,20,1,Le Mans Sarthe Basket (France),1995 DOB *,France,2016
+54,Kay Felder,ATL,PG,176,21,2,Oakland,Jr *,United States,2016
+55,Marcus Paige,BRK,G,164,22,1,North Carolina,Sr,United States,2016
+56,Daniel Hamilton,DEN,SG,195,20,2,UConn,So *,United States,2016
+57,Zhelin Wang,MEM,C,251,22,0,Fujian (China),1994 DOB,China,2016
+58,Abdel Nader,BOS,SF,225,22,5,Iowa State,Sr,United States / Egypt,2016
+59,Isaiah Cousins,SAC,G,191,22,0,Oklahoma,Sr,United States,2016
+60,Tyrone Wallace,UTH,G,198,22,4,California,Sr,United States,2016
+1,Markelle Fultz,PHL,PG,209,19,6,Washington,Fr *,United States,2017
+2,Lonzo Ball,LAL,PG,190,19,6,UCLA,Fr *,United States,2017
+3,Jayson Tatum,BOS,SF,210,19,6,Duke,Fr *,United States,2017
+4,Josh Jackson,PHX,SF,207,20,5,Kansas,Fr *,United States,2017
+5,De'Aaron Fox,SAC,PG,185,19,6,Kentucky,Fr *,United States,2017
+6,Jonathan Isaac,ORL,SF,230,19,6,Florida State,Fr *,United States,2017
+7,Lauri Markkanen,MIN,SF,240,20,6,Arizona,Fr *,Finland,2017
+8,Frank Ntilikina,NYK,PG,200,18,6,Strasbourg IG (France),1998 DOB *,Belgium / France,2017
+9,Dennis Smith,DAL,PG,205,19,6,NC State,Fr *,United States,2017
+10,Zach Collins,SAC,C,250,19,6,Gonzaga,Fr *,United States,2017
+11,Malik Monk,CHA,SG,200,19,6,Kentucky,Fr *,United States,2017
+12,Luke Kennard,DET,SG,206,20,6,Duke,So *,United States,2017
+13,Donovan Mitchell,DEN,SG,215,20,6,Louisville,So *,United States,2017
+14,Bam Adebayo,MIA,C,255,19,6,Kentucky,Fr *,United States,2017
+15,Justin Jackson,POR,F,220,22,6,North Carolina,Jr *,United States,2017
+16,Justin Patton,CHI,C,241,20,4,Creighton,Fr *,United States,2017
+17,D.J. Wilson,MIL,F,231,21,5,Michigan,So *,United States,2017
+18,T.J. Leaf,IND,PF,225,20,4,UCLA,Fr *,United States / Israel,2017
+19,John Collins,ATL,PF,226,19,6,Wake Forest,So *,United States,2017
+20,Harry Giles,POR,PF,240,19,4,Duke,Fr *,United States,2017
+21,Terrance Ferguson,OKC,SG,190,19,4,Adelaide (Australia),1998 DOB,United States,2017
+22,Jarrett Allen,BRK,C,243,19,6,Texas,Fr *,United States,2017
+23,OG Anunoby,TOR,SF,240,19,6,Indiana,So *,England / United States,2017
+24,Tyler Lydon,UTH,PF,225,21,2,Syracuse,So *,United States,2017
+25,Anzejs Pasecniks,ORL,C,229,21,2,Gran Canaria (Spain),1995 DOB,Latvia,2017
+26,Caleb Swanigan,POR,C,260,20,3,Purdue,So *,United States,2017
+27,Kyle Kuzma,BRK,F,221,21,6,Utah,Jr *,United States,2017
+28,Tony Bradley,LAL,C,248,19,6,North Carolina,Fr *,United States,2017
+29,Derrick White,SAN,G,190,22,6,Colorado,Sr,United States,2017
+30,Josh Hart,UTH,SG,215,22,6,Villanova,Sr,United States,2017
+31,Frank Jackson,CHA,SG,205,19,6,Duke,Fr *,United States,2017
+32,Davon Reed,PHX,SF,206,22,4,Miami (FL),Sr,United States,2017
+33,Wesley Iwundu,ORL,F,195,22,5,Kansas State,Sr,United States,2017
+34,Frank Mason,SAC,G,190,23,4,Kansas,Sr,United States,2017
+35,Ivan Rabb,ORL,PF,220,20,3,California,So *,United States,2017
+36,Jonah Bolden,PHL,SF,220,21,2,FMP Beograd (Serbia),1996 DOB,Australia,2017
+37,Semi Ojeleye,BOS,SF,240,22,5,Southern Methodist,Jr *,United States,2017
+38,Jordan Bell,CHI,PF,216,22,5,Oregon,Jr *,United States,2017
+39,Jawun Evans,PHL,PG,190,20,2,Oklahoma State,So *,United States,2017
+40,Dwayne Bacon,NOP,SF,221,21,4,Florida State,So *,United States,2017
+41,Tyler Dorsey,ATL,SG,183,21,3,Oregon,So *,United States / Greece,2017
+42,Thomas Bryant,UTH,C,248,19,6,Indiana,So *,United States,2017
+43,Isaiah Hartenstein,HOU,PF,250,19,5,Zalgiris (Lithuania),1998 DOB *,United States / Germany,2017
+44,Damyean Dotson,NYK,SG,205,23,5,Houston,Sr,United States,2017
+45,Dillon Brooks,HOU,F,225,21,6,Oregon,Jr *,Canada,2017
+46,Sterling Brown,PHL,G,219,22,6,Southern Methodist,Sr,United States,2017
+47,Ike Anigbogu,IND,C,252,18,2,UCLA,Fr *,United States,2017
+48,Sindarius Thornwell,MIL,SG,215,22,3,South Carolina,Sr,United States,2017
+49,Vlatko Cancar,DEN,SF,236,20,4,KK Mega Bemax (Serbia),1997 DOB *,Slovenia,2017
+50,Mathias Lessort,PHL,F,250,21,0,Nanterre 92 (France),1995 DOB,France,2017
+51,Monte Morris,DEN,G,183,21,6,Iowa State,Sr,United States / Nigeria,2017
+52,Edmond Sumner,NOP,G,196,21,5,Xavier,So *,United States,2017
+53,Kadeem Allen,BOS,G,200,24,3,Arizona,Sr,United States,2017
+54,Alec Peters,PHX,F,225,22,1,Valparaiso,Sr,United States,2017
+55,Nigel Williams-Goss,UTH,SG,190,22,1,Gonzaga,Jr *,United States,2017
+56,Jabari Bird,BOS,SG,198,22,2,California,Sr,United States,2017
+57,Sasha Vezenkov,BRK,PF,225,21,0,FC Barcelona II (Spain),1995 DOB,Cyprus / Bulgaria,2017
+58,Ognjen Jaramaz,NYK,SG,181,21,0,KK Mega Bemax (Serbia),1995 DOB,Serbia,2017
+59,Jaron Blossomgame,SAN,F,220,23,1,Clemson,Sr,United States,2017
+60,Alpha Kaba,ATL,PF,242,21,0,KK Mega Bemax (Serbia),1996 DOB *,France / Guinea,2017
+1,Deandre Ayton,PHX,C,247,19,5,Arizona,Fr *,Bahamas,2018
+2,Marvin Bagley III,SAC,PF,235,19,5,Duke,Fr *,United States,2018
+3,Luka Doncic,ATL,SF,230,19,5,Real Madrid (Spain),1999 DOB *,Slovenia,2018
+4,"Jaren Jackson, Jr.",MEM,PF,242,18,5,Michigan State,Fr *,United States,2018
+5,Trae Young,DAL,PG,164,19,5,Oklahoma,Fr *,United States,2018
+6,Mohamed Bamba,ORL,C,231,20,5,Texas,Fr *,United States,2018
+7,"Wendell Carter, Jr.",CHI,PF,270,19,5,Duke,Fr *,United States,2018
+8,Collin Sexton,CLE,PG,190,19,5,Alabama,Fr *,United States,2018
+9,Kevin Knox,NYK,SF,215,18,5,Kentucky,Fr *,United States,2018
+10,Mikal Bridges,PHL,SG,209,21,5,Villanova,Jr *,United States,2018
+11,Shai Gilgeous-Alexander,CHA,PG,195,19,5,Kentucky,Fr *,Canada,2018
+12,Miles Bridges,LAC,SF,225,20,4,Michigan State,So *,United States,2018
+13,Jerome Robinson,LAC,SG,190,21,3,Boston College,Jr *,United States,2018
+14,"Michael Porter, Jr.",DEN,PF,218,19,5,Missouri,Fr *,United States,2018
+15,"Troy Brown, Jr.",WAS,SF,215,18,5,Oregon,Fr *,United States,2018
+16,Zhaire Smith,PHX,SG,205,19,2,Texas Tech,Fr *,United States,2018
+17,Donte DiVincenzo,MIL,SG,203,21,5,Villanova,So *,United States,2018
+18,Lonnie Walker,SAN,SG,204,19,5,Miami (FL),Fr *,United States,2018
+19,Kevin Huerter,ATL,SF,198,19,5,Maryland,So *,United States,2018
+20,Josh Okogie,MIN,SG,213,19,5,Georgia Tech,So *,Nigeria / United States,2018
+21,Grayson Allen,UTH,SG,198,22,5,Duke,Sr,United States,2018
+22,Chandler Hutchison,CHI,SG,197,22,4,Boise State,Sr,United States,2018
+23,Aaron Holiday,IND,PG,185,21,5,UCLA,Jr *,United States,2018
+24,Anfernee Simons,POR,SG,193,19,5,IMG Academy (Florida),1999 DOB *,United States,2018
+25,Moe Wagner,LAL,PF,245,21,5,Michigan,Jr *,Germany,2018
+26,Landry Shamet,PHL,PG,190,21,5,Wichita State,So *,United States,2018
+27,Robert Williams,BOS,PF,249,20,5,Texas A&M,So *,United States,2018
+28,Jacob Evans,GOS,SG,210,21,2,Cincinnati,Jr *,United States,2018
+29,Dzanan Musa,BRK,SG,217,19,2,Cedevita (Croatia),1999 DOB *,Bosnia and Herzegovina,2018
+30,Omari Spellman,ATL,PF,245,20,3,Villanova,Fr *,United States / Lebanon,2018
+31,Elie Okobo,PHX,PG,190,20,2,Pau-Orthez (France),1997 DOB *,France,2018
+32,Jevon Carter,MEM,PG,200,22,5,West Virginia,Sr,United States,2018
+33,Jalen Brunson,DAL,PG,190,21,5,Villanova,Jr *,United States,2018
+34,Devonte' Graham,ATL,PG,195,23,5,Kansas,Sr,United States,2018
+35,"Melvin Frazier, Jr.",ORL,SF,215,21,3,Tulane,Jr *,United States,2018
+36,Mitchell Robinson,NYK,C,240,20,5,,*,United States,2018
+37,"Gary Trent, Jr.",SAC,SG,204,19,5,Duke,Fr *,United States,2018
+38,Khyri Thomas,PHL,SG,210,22,3,Creighton,Jr *,United States,2018
+39,Isaac Bonga,PHL,SG,180,18,4,Fraport Skyliners (Germany),1999 DOB *,Germany,2018
+40,Rodions Kurucs,BRK,SF,230,20,3,Barca (Spain),1998 DOB *,Latvia,2018
+41,Jarred Vanderbilt,ORL,PF,214,19,5,Kentucky,Fr *,United States,2018
+42,"Bruce Brown, Jr.",DET,SG,202,21,5,Miami (FL),So *,United States,2018
+43,Justin Jackson,DEN,SF,225,21,0,Maryland,So *,Canada,2018
+44,Yusuf Sanon,WAS,SG,185,18,0,Union Olimpija (Slovenia),1999 DOB *,Ukraine,2018
+45,Hamidou Diallo,BRK,SG,202,19,5,Kentucky,Fr *,United States / Guinea,2018
+46,De'Anthony Melton,HOU,SG,200,20,5,USC,So *,United States,2018
+47,Svi Mykhailiuk,LAL,SF,205,21,5,Kansas,Sr,Ukraine,2018
+48,Keita Bates-Diop,MIN,SF,229,22,5,Ohio State,Jr *,United States,2018
+49,Chimezie Metu,SAN,PF,225,21,5,USC,Jr *,United States / Nigeria,2018
+50,Alize Johnson,IND,SF,210,22,5,Missouri State,Sr,United States,2018
+51,Tony Carr,NOP,PG,200,20,0,Penn State,So *,United States,2018
+52,Vince Edwards,UTH,SF,225,22,1,Purdue,Sr,United States,2018
+53,Devon Hall,OKC,SG,215,22,1,Virginia,Sr,United States,2018
+54,Shake Milton,DAL,SG,205,21,5,Southern Methodist,Jr *,United States,2018
+55,Arnoldas Kulboka,CHA,SF,225,20,1,Orlandina Basket (Italy),1998 DOB *,Lithuania,2018
+56,Raymond Spalding,PHL,PF,225,21,3,Louisville,Jr *,United States,2018
+57,Kevin Hervey,OKC,PF,230,21,1,Texas-Arlington,Sr,United States,2018
+58,Thomas Welsh,DEN,C,255,22,1,UCLA,Sr,United States,2018
+59,George King,PHX,SF,220,24,2,Colorado,Sr,United States,2018
+60,Kostas Antetokounmpo,PHL,PF,200,20,4,Dayton,Fr *,Greece / United States,2018
+1,Zion Williamson,NOP,PF,284,18,4,Duke,Fr *,United States,2019
+2,Ja Morant,MEM,G,174,19,4,Murray State,So *,United States,2019
+3,R.J. Barrett,NYK,SG,214,19,4,Duke,Fr *,Canada,2019
+4,De'Andre Hunter,LAL,PF,221,21,4,Virginia,So *,United States,2019
+5,Darius Garland,CLE,G,192,19,4,Vanderbilt,Fr *,United States,2019
+6,Jarrett Culver,PHX,SG,195,20,4,Texas Tech,So *,United States,2019
+7,Coby White,CHI,PG,195,19,4,North Carolina,Fr *,United States,2019
+8,Jaxson Hayes,ATL,PF,220,19,4,Texas,Fr *,United States,2019
+9,Rui Hachimura,WAS,F,230,21,4,Gonzaga,Jr *,Japan,2019
+10,Cam Reddish,ATL,G,217,19,4,Duke,Fr *,United States,2019
+11,Cameron Johnson,MIN,G,210,23,4,North Carolina,Sr,United States,2019
+12,P.J. Washington,CHA,PF,230,20,4,Kentucky,So *,United States,2019
+13,Tyler Herro,MIA,SG,195,19,4,Kentucky,Fr *,United States,2019
+14,Romeo Langford,BOS,SG,216,19,4,Indiana,Fr *,United States,2019
+15,Sekou Doumbouya,DET,F,235,18,3,CSP Limoges (France),2000 DOB *,France / Guinea,2019
+16,Chuma Okeke,ORL,PF,229,20,3,Auburn,So *,United States,2019
+17,Nickeil Alexander-Walker,BRK,SG,205,20,4,Virginia Tech,So *,Canada,2019
+18,Goga Bitadze,IND,C,250,19,4,KK Mega Bemax (Serbia),1999 DOB *,Georgia,2019
+19,Luka Samanic,SAN,PF,227,19,4,Union Olimpija (Slovenia),2000 DOB *,Croatia,2019
+20,Matisse Thybulle,BOS,SF,201,22,4,Washington,Sr,United States / Australia,2019
+21,Brandon Clarke,OKC,PF,215,22,4,Gonzaga,Jr *,Canada,2019
+22,Grant Williams,BOS,SF,236,20,4,Tennessee,Jr *,United States,2019
+23,Darius Bazley,UTH,PF,216,19,4,,*,United States,2019
+24,Ty Jerome,PHL,PG,195,21,4,Virginia,Jr *,United States,2019
+25,Nassir Little,POR,SF,220,19,4,North Carolina,Fr *,United States,2019
+26,Dylan Windler,CLE,SF,196,22,4,Belmont,Sr,United States,2019
+27,Mfiondu Kabengele,BRK,SF,250,21,3,Florida State,So *,Canada,2019
+28,Jordan Poole,GOS,SG,194,20,4,Michigan,So *,United States,2019
+29,Keldon Johnson,SAN,SF,220,19,4,Kentucky,Fr *,United States,2019
+30,"Kevin Porter, Jr.",MIL,SF,203,19,4,USC,Fr *,United States,2019
+31,Nicolas Claxton,BRK,C,215,20,4,Georgia,So *,United States / U.S. Virgin Islands,2019
+32,KZ Okpala,PHX,SG,215,20,4,Stanford,So *,United States / Nigeria,2019
+33,Carsen Edwards,PHL,PG,200,21,3,Purdue,Jr *,United States,2019
+34,Bruno Fernando,PHL,C,240,20,4,Maryland,So *,Angola,2019
+35,Didi Louzada,ATL,SF,215,19,2,Franca (Brazil),1999 DOB *,Brazil,2019
+36,Cody Martin,CHA,F,205,23,4,Nevada,Sr,United States,2019
+37,Deividas Sirvydis,DAL,GF,190,19,2,Lietuvos Rytas II (Lithuania),2000 DOB *,Lithuania,2019
+38,Daniel Gafford,CHI,C,234,20,4,Arkansas,So *,United States,2019
+39,Alen Smailagic,NOP,PF,215,18,2,Santa Cruz Warriors,2000 DOB,Serbia,2019
+40,Justin James,SAC,SG,190,22,3,Wyoming,Sr,United States,2019
+41,Eric Paschall,GOS,F,255,22,4,Villanova,Sr,United States,2019
+42,Admiral Schofield,PHL,SF,241,22,3,Tennessee,Sr,United States,2019
+43,Jaylen Nowell,MIN,SG,201,19,4,Washington,So *,United States,2019
+44,Bol Bol,MIA,C,220,19,4,Oregon,Fr *,United States,2019
+45,Isaiah Roby,DET,SF,230,21,4,Nebraska,Jr *,United States,2019
+46,Talen Horton-Tucker,ORL,SF,234,18,4,Iowa State,Fr *,United States,2019
+47,Ignas Brazdeikis,SAC,SF,221,20,3,Michigan,Fr *,Lithuania / Canada,2019
+48,Terance Mann,LAC,SG,215,22,4,Florida State,Sr,United States,2019
+49,Quinndary Weatherspoon,SAN,SG,205,22,3,Mississippi State,Sr,United States,2019
+50,Jarrell Brantley,IND,SF,250,23,3,Charleston,Sr,United States,2019
+51,Tremont Waters,BOS,PG,175,21,3,LSU,So *,United States / Puerto Rico,2019
+52,Jalen McDaniels,CHA,PF,190,21,4,San Diego State,So *,United States,2019
+53,Justin Wright-Foreman,UTH,SG,190,21,1,Hofstra,Sr,United States,2019
+54,Marial Shayok,PHL,G,198,23,1,Iowa State,Sr,Canada / South Sudan,2019
+55,Kyle Guy,NYK,SG,167,21,3,Virginia,Jr *,United States,2019
+56,Jaylen Hands,LAC,G,180,20,0,UCLA,So *,United States,2019
+57,Jordan Bone,NOP,SG,180,21,2,Tennessee,Jr *,United States,2019
+58,Miye Oni,GOS,SF,206,21,3,Yale,Jr *,United States / Nigeria,2019
+59,Dewan Hernandez,TOR,FC,235,22,1,Miami (FL),Jr *,United States,2019
+60,Vanja Marinkovic,SAC,G,194,22,0,KK Partizan (Serbia),1997 DOB,Serbia,2019
+1,Anthony Edwards,MIN,SF,225,19,3,Georgia,Fr *,United States,2020
+2,James Wiseman,GOS,C,240,19,3,Memphis,Fr *,United States,2020
+3,LaMelo Ball,CHA,G,180,19,3,Illawarra (Australia),2001 DOB,United States,2020
+4,Patrick Williams,CHI,G,215,19,3,Florida State,Fr *,United States,2020
+5,Isaac Okoro,CLE,SG,225,19,3,Auburn,Fr *,United States,2020
+6,Onyeka Okongwu,ATL,PF,240,19,3,USC,Fr *,United States,2020
+7,Killian Hayes,DET,G,195,19,3,Ratiopharm Ulm (Germany),2001 DOB *,France / United States,2020
+8,Obi Toppin,NYK,F,220,22,3,Dayton,So *,United States,2020
+9,Deni Avdija,WAS,SG,210,19,3,Maccabi Tel Aviv U18 (Israel),2001 DOB *,Israel,2020
+10,Jalen Smith,PHX,C,215,20,3,Maryland,So *,United States,2020
+11,Devin Vassell,SAN,SG,200,20,3,Florida State,So *,United States,2020
+12,Tyrese Haliburton,SAC,PG,185,20,3,Iowa State,So *,United States,2020
+13,"Kira Lewis, Jr.",NOP,PG,170,19,3,Alabama,So *,United States,2020
+14,Aaron Nesmith,BOS,F,215,21,3,Vanderbilt,So *,United States,2020
+15,Cole Anthony,ORL,PG,185,20,3,North Carolina,Fr *,United States,2020
+16,Isaiah Stewart II,POR,C,250,19,3,Washington,Fr *,United States,2020
+17,Aleksej Pokusevski,MIN,C,210,18,3,Olympiacos U18 (Greece),2001 DOB *,Serbia,2020
+18,Josh Green,DAL,SG,200,20,3,Arizona,Fr *,United States / Australia,2020
+19,Saddiq Bey,BRK,F,215,21,3,Villanova,So *,United States,2020
+20,Precious Achiuwa,MIA,SF,243,21,3,Memphis,Fr *,Nigeria,2020
+21,Tyrese Maxey,PHL,PG,200,20,3,Kentucky,Fr *,United States,2020
+22,Zeke Nnaji,DEN,PF,240,19,3,Arizona,Fr *,United States,2020
+23,Leandro Bolmaro,NYK,SG,200,20,2,FC Barcelona II (Spain),2000 DOB *,Argentina,2020
+24,R.J. Hampton,MIL,G,175,19,3,New Zealand (New Zealand),2001 DOB,United States,2020
+25,Immanuel Quickley,OKC,PG,190,21,3,Kentucky,So *,United States,2020
+26,Payton Pritchard,BOS,PG,195,22,3,Oregon,Sr,United States,2020
+27,Udoka Azubuike,UTH,C,270,21,3,Kansas,Sr,Nigeria,2020
+28,Jaden McDaniels,LAL,F,185,20,3,Washington,Fr *,United States,2020
+29,Malachi Flynn,TOR,PG,185,22,3,San Diego State,Jr *,United States,2020
+30,Desmond Bane,BOS,SG,215,22,3,TCU,Sr,United States,2020
+31,Tyrell Terry,DAL,PG,170,20,2,Stanford,Fr *,United States,2020
+32,"Vernon Carey, Jr.",CHA,PF,270,19,3,Duke,Fr *,United States,2020
+33,Daniel Oturu,MIN,FC,240,21,2,Minnesota,So *,United States,2020
+34,Theo Maledon,PHL,PG,175,19,3,ASVEL Basket (France),2001 DOB *,France,2020
+35,"Xavier Tillman, Sr.",SAC,PF,245,21,3,Michigan State,Jr *,United States,2020
+36,Tyler Bey,PHL,PF,215,22,1,Colorado,Jr *,United States,2020
+37,Vit Krejci,WAS,PG,195,20,2,Zaragoza U18 (Spain),2000 DOB *,Czech Republic,2020
+38,Saben Lee,UTH,PG,183,21,3,Vanderbilt,Jr *,United States,2020
+39,Elijah Hughes,NOP,SF,215,22,2,Syracuse,Jr *,United States,2020
+40,Robert Woodard II,MEM,G,230,21,2,Mississippi State,So *,United States,2020
+41,Tre Jones,SAN,PG,185,20,3,Duke,So *,United States,2020
+42,Nick Richards,NOP,C,245,22,3,Kentucky,Jr *,Jamaica,2020
+43,Jahmi'us Ramsey,SAC,PG,190,19,2,Texas Tech,Fr *,United States,2020
+44,Marko Simonovic,CHI,C,220,21,2,KK Mega Bemax (Serbia),1999 DOB *,Montenegro,2020
+45,Jordan Nwora,MIL,F,225,22,3,Louisville,Jr *,United States / Nigeria,2020
+46,C.J. Elleby,POR,SF,200,20,2,Washington State,So *,United States,2020
+47,Yam Madar,BOS,G,180,19,0,Hapoel Tel Aviv (Israel),2000 DOB *,Israel,2020
+48,Nico Mannion,GOS,PG,190,19,1,Arizona,Fr *,Italy / United States,2020
+49,Isaiah Joe,PHL,SG,165,21,3,Arkansas,So *,United States,2020
+50,Skylar Mays,ATL,PG,205,23,3,LSU,Sr,United States,2020
+51,Justinian Jessup,GOS,SF,202,22,0,Boise State,Sr,United States,2020
+52,K.J. Martin,SAC,F,215,19,3,IMG Academy (Florida),2001 DOB *,United States,2020
+53,Cassius Winston,OKC,PG,185,22,2,Michigan State,Sr,United States,2020
+54,Cassius Stanley,IND,G,190,21,2,Duke,Fr *,United States,2020
+55,Jay Scrubb,BRK,SG,220,20,3,John A. Logan,So *,United States,2020
+56,Grant Riller,CHA,SG,195,23,2,Charleston,Sr,United States,2020
+57,Reggie Perry,LAC,F,250,20,2,Mississippi State,So *,United States,2020
+58,"Paul Reed, Jr.",PHL,F,210,21,3,DePaul,Jr *,United States,2020
+59,Jalen Harris,TOR,SG,195,22,1,Nevada,Jr *,United States,2020
+60,Sam Merrill,NOP,G,205,24,3,Utah State,Sr,United States,2020
+1,Cade Cunningham,DET,SF,220,19,2,Oklahoma State,Fr *,United States,2021
+2,Jalen Green,HOU,SG,186,19,2,NBA G League Ignite,2002 DOB,United States,2021
+3,Evan Mobley,CLE,PF,215,20,2,USC,Fr *,United States,2021
+4,Scottie Barnes,TOR,SF,237,19,2,Florida State,Fr *,United States,2021
+5,Jalen Suggs,ORL,SG,205,20,2,Gonzaga,Fr *,United States,2021
+6,Josh Giddey,OKC,G,216,18,2,Adelaide (Australia),2002 DOB *,Australia,2021
+7,Jonathan Kuminga,GOS,F,225,18,2,NBA G League Ignite,2002 DOB,Democratic Republic of the Congo,2021
+8,Franz Wagner,ORL,SF,220,19,2,Michigan,So *,Germany,2021
+9,Davion Mitchell,SAC,PG,202,22,2,Baylor,Jr *,United States,2021
+10,Ziaire Williams,NOP,F,185,19,2,Stanford,Fr *,United States,2021
+11,James Bouknight,CHA,G,190,20,2,UConn,So *,United States,2021
+12,Joshua Primo,SAN,G,189,18,2,Alabama,Fr *,Canada,2021
+13,Chris Duarte,IND,PG,190,24,2,Oregon,Sr *,Canada / Dominican Republic,2021
+14,Moses Moody,GOS,SG,211,19,2,Arkansas,Fr *,United States,2021
+15,Corey Kispert,WAS,SF,224,22,2,Gonzaga,Sr *,United States,2021
+16,Alperen Sengun,OKC,C,243,19,2,Besiktas Icrypex (Turkey),2002 DOB *,Turkey,2021
+17,Trey Murphy III,MEM,G,206,21,2,Virginia,Jr *,United States,2021
+18,Tre Mann,OKC,PG,178,20,2,Florida,So *,United States,2021
+19,Kai Jones,NYK,PF,221,20,2,Texas,So *,Bahamas,2021
+20,Jalen Johnson,ATL,PF,219,19,2,Duke,Fr *,United States,2021
+21,Keon Johnson,NYK,PG,185,19,2,Tennessee,Fr *,United States,2021
+22,Isaiah Jackson,LAL,PF,205,19,2,Kentucky,Fr *,United States,2021
+23,Usman Garuba,HOU,C,229,19,2,Real Madrid (Spain),2002 DOB *,Spain,2021
+24,Josh Christopher,HOU,G,215,19,2,Arizona State,Fr *,United States,2021
+25,Quentin Grimes,LAC,SG,210,21,2,Houston,Jr *,United States,2021
+26,Bones Hyland,DEN,G,169,20,2,VCU,So *,United States,2021
+27,Cam Thomas,BRK,PG,210,19,2,LSU,Fr *,United States,2021
+28,Jaden Springer,PHL,SG,202,18,2,Tennessee,Fr *,United States,2021
+29,Day'Ron Sharpe,PHX,PF,265,19,2,North Carolina,Fr *,United States,2021
+30,Santi Aldama,UTH,C,215,20,2,Loyola (MD),So *,Spain,2021
+31,Isaiah Todd,MIL,PF,219,19,2,NBA G League Ignite,2001 DOB,United States,2021
+32,Jeremiah Robinson-Earl,NYK,PF,240,20,2,Villanova,So *,United States,2021
+33,Jason Preston,ORL,G,181,21,2,Ohio,Jr *,United States,2021
+34,Rokas Jokubaitis,OKC,PG,182,20,0,Zalgiris (Lithuania),2000 DOB *,Lithuania,2021
+35,Herb Jones,NOP,SF,206,22,2,Alabama,Sr *,United States,2021
+36,Miles McBride,OKC,G,195,20,2,West Virginia,So *,United States,2021
+37,J.T. Thor,DET,PF,203,18,2,Auburn,Fr *,United States,2021
+38,Ayo Dosunmu,CHI,PG,200,21,2,Illinois,Jr *,United States,2021
+39,Neemias Queta,SAC,C,248,22,2,Utah State,Jr *,Portugal,2021
+40,Jared Butler,NOP,PG,193,20,2,Baylor,Jr *,United States,2021
+41,Joe Wieskamp,SAN,SF,205,21,2,Iowa,Jr *,United States,2021
+42,Isaiah Livers,DET,PF,232,23,2,Michigan,Sr *,United States,2021
+43,Greg Brown III,NOP,SF,206,19,2,Texas,Fr *,United States,2021
+44,Kessler Edwards,BRK,SG,203,20,2,Pepperdine,Jr *,United States,2021
+45,Juhann Begarin,BOS,SG,214,18,0,Paris Basketball (France),2002 DOB *,France,2021
+46,Dalano Banton,TOR,PG,204,21,2,Nebraska,So *,Canada,2021
+47,David Johnson,TOR,SG,203,20,1,Louisville,So *,United States,2021
+48,Sharife Cooper,ATL,PG,176,20,1,Auburn,Fr *,United States,2021
+49,Marcus Zegarowski,BRK,PG,181,22,0,Creighton,Jr *,United States,2021
+50,Filip Petrusev,PHL,FC,225,21,0,KK Mega Bemax (Serbia),2000 DOB,Serbia,2021
+51,"B.J. Boston, Jr.",MEM,SG,188,19,2,Kentucky,Fr *,United States,2021
+52,Luka Garza,DET,C,243,22,2,Iowa,Sr *,United States / Bosnia and Herzegovina,2021
+53,Charles Bassey,PHL,PF,230,20,2,Western Kentucky,Jr *,Nigeria / United States,2021
+54,Sandro Mamukelashvili,IND,F,240,22,2,Seton Hall,Sr *,Georgia,2021
+55,Aaron Wiggins,OKC,F,190,22,2,Maryland,Jr *,United States,2021
+56,Scottie Lewis,CHA,SF,185,21,1,Florida,So *,United States,2021
+57,Balsa Koprivica,CHA,C,240,21,0,Florida State,So *,United States / Serbia,2021
+58,Jericho Sims,NYK,C,250,22,2,Texas,Sr *,United States,2021
+59,Raiquan Gray,BRK,PF,269,22,1,Florida State,Jr *,United States,2021
+60,Georgios Kalaitzakis,IND,F,205,22,1,Panathinaikos (Greece),1999 DOB,Greece,2021
+1,Paolo Banchero,ORL,C,250,19,1,Duke,Fr *,United States / Italy,2022
+2,Chet Holmgren,OKC,C,195,20,1,Gonzaga,Fr *,United States,2022
+3,"Jabari Smith, Jr.",HOU,F,220,19,1,Auburn,Fr *,United States,2022
+4,Keegan Murray,SAC,F,225,21,1,Iowa,So *,United States,2022
+5,Jaden Ivey,DET,G,195,20,1,Purdue,So *,United States,2022
+6,Bennedict Mathurin,IND,GF,210,20,1,Arizona,So *,Canada / Haiti,2022
+7,Shaedon Sharpe,POR,F,205,19,1,Kentucky,RS-Fr *,Canada,2022
+8,Dyson Daniels,NOP,GF,199,19,1,NBA G League Ignite,2003 DOB,Australia,2022
+9,Jeremy Sochan,SAN,SG,230,19,1,Baylor,Fr *,United States / Poland,2022
+10,Johnny Davis,WAS,F,195,20,1,Wisconsin,So *,United States,2022
+11,Ousmane Dieng,NYK,SG,185,19,1,New Zealand (New Zealand),2003 DOB *,France,2022
+12,Jalen Williams,OKC,G,211,21,1,Santa Clara,Jr *,United States,2022
+13,Jalen Duren,CHA,PF,250,18,1,Memphis,Fr *,United States,2022
+14,Ochai Agbaji,CLE,SF,215,22,1,Kansas,Sr *,United States,2022
+15,Mark Williams,CHA,C,240,20,1,Duke,So *,United States,2022
+16,"A.J. Griffin, Jr.",ATL,SG,220,18,1,Duke,Fr *,United States,2022
+17,Tari Eason,HOU,F,215,21,1,LSU,So *,United States,2022
+18,Dalen Terry,CHI,PG,195,19,1,Arizona,So *,United States,2022
+19,Jake LaRavia,MIN,F,235,20,1,Wake Forest,Jr *,United States,2022
+20,Malaki Branham,SAN,GF,180,19,1,Ohio State,Fr *,United States,2022
+21,Christian Braun,DEN,SF,220,21,1,Kansas,Jr *,United States,2022
+22,Walker Kessler,MEM,C,245,20,1,Auburn,So *,United States,2022
+23,David Roddy,PHL,F,255,21,1,Colorado State,Jr *,United States,2022
+24,MarJon Beauchamp,MIL,SG,199,21,1,NBA G League Ignite,2000 DOB,United States,2022
+25,Blake Wesley,SAN,SG,185,19,1,Notre Dame,Fr *,United States,2022
+26,"Wendell Moore, Jr.",DAL,SF,215,20,1,Duke,Jr *,United States,2022
+27,Nikola Jovic,MIA,F,205,19,1,KK Mega Bemax (Serbia),2003 DOB *,Serbia,2022
+28,"Patrick Baldwin, Jr.",GOS,SG,220,19,1,Milwaukee,Fr *,United States,2022
+29,"TyTy Washington, Jr.",MEM,PG,195,20,1,Kentucky,Fr *,United States,2022
+30,Peyton Watson,OKC,GF,200,19,1,UCLA,Fr *,United States,2022
+31,Andrew Nembhard,IND,PG,191,22,1,Gonzaga,Sr *,Canada,2022
+32,Caleb Houstan,ORL,SF,205,19,1,Michigan,Fr *,Canada,2022
+33,Christian Koloko,TOR,C,230,22,1,Arizona,Jr *,Cameroon,2022
+34,Jaylin Williams,OKC,C,240,19,1,Arkansas,So *,United States,2022
+35,Max Christie,LAL,F,190,19,1,Michigan State,Fr *,United States,2022
+36,Gabriele Procida,POR,SG,191,20,0,Fortituto Kontatto Bologna (Italy),2002 DOB *,Italy,2022
+37,Jaden Hardy,SAC,SG,198,19,1,NBA G League Ignite,2002 DOB,United States,2022
+38,Kennedy Chandler,SAN,PG,170,19,1,Tennessee,Fr *,United States,2022
+39,Khalifa Diop,CLE,FC,231,20,0,Gran Canaria (Spain),2002 DOB *,Senegal,2022
+40,Bryce McGowens,MIN,GF,175,19,1,Nebraska,Fr *,United States,2022
+41,E.J. Liddell,NOP,PF,240,21,1,Ohio State,Jr *,United States,2022
+42,Trevor Keels,NYK,PG,221,18,1,Duke,Fr *,United States,2022
+43,Moussa Diabate,LAC,PF,210,20,1,Michigan,Fr *,France,2022
+44,Ryan Rollins,ATL,G,180,19,1,Toledo,So *,United States,2022
+45,Josh Minott,CHA,F,205,19,1,Memphis,Fr *,United States,2022
+46,Ismael Kamagate,DET,C,220,21,0,Paris Basketball (France),2001 DOB *,France,2022
+47,"Vincent Williams, Jr.",MEM,SF,205,21,1,VCU,Sr *,United States,2022
+48,Kendall Brown,MIN,G,205,19,1,Baylor,Fr *,United States,2022
+49,Isaiah Mobley,CLE,SF,238,22,1,USC,Jr *,United States,2022
+50,Matteo Spagnolo,MIN,SG,196,19,0,Vanoli Cremona (Italy),2003 DOB *,Italy,2022
+51,Tyrese Martin,GOS,GF,215,23,1,UConn,Sr *,United States,2022
+52,Karlo Matkovic,NOP,PF,231,21,0,KK Mega Bemax (Serbia),2001 DOB *,Bosnia and Herzegovina / Croatia,2022
+53,J.D. Davison,BOS,F,195,19,1,Alabama,Fr *,United States,2022
+54,Yannick Nzosa,WAS,C,174,18,0,Unicaja (Spain),2003 DOB *,Democratic Republic of the Congo,2022
+55,Gui Santos,GOS,GF,185,20,0,Minas (Brazil),2002 DOB *,Brazil / Portugal,2022
+56,Luke Travers,CLE,F,208,20,0,Perth (Australia),2001 DOB *,Australia,2022
+57,Jabari Walker,POR,F,227,19,1,Colorado,So *,United States,2022
+58,Hugo Besson,IND,G,196,21,0,New Zealand (New Zealand),2001 DOB *,France,2022
+1,Victor Wembanyama,SAN,F,210,19,0,Boulogne-Levallois (France),2004 DOB *,France,2023
+2,Brandon Miller,CHA,F,200,20,0,Alabama,Fr *,United States,2023
+3,Scoot Henderson,POR,G,202,19,0,NBA G League Ignite,2004 DOB,United States,2023
+4,Amen Thompson,HOU,G,200,20,0,Overtime Elite (Georgia),2003 DOB,United States,2023
+5,Ausar Thompson,DET,G,205,20,0,Overtime Elite (Georgia),2003 DOB,United States,2023
+6,Anthony Black,ORL,G,200,19,0,Arkansas,Fr *,United States,2023
+7,Bilal Coulibaly,IND,GF,195,18,0,Espoirs Boulogne-Levallois (France),2004 DOB *,France,2023
+8,Jarace Walker,WAS,G,235,19,0,Houston,Fr *,United States,2023
+9,Taylor Hendricks,UTH,F,215,19,0,UCF,Fr *,United States,2023
+10,Cason Wallace,DAL,G,195,19,0,Kentucky,Fr *,United States,2023
+11,Jett Howard,ORL,GF,215,19,0,Michigan,Fr *,United States,2023
+12,Dereck Lively II,OKC,C,230,19,0,Duke,Fr *,United States,2023
+13,Gradey Dick,TOR,GF,200,19,0,Kansas,Fr *,United States,2023
+14,Jordan Hawkins,NOP,G,190,21,0,UConn,So *,United States,2023
+15,Kobe Bufkin,ATL,G,195,19,0,Michigan,So *,United States,2023
+16,Keyonte George,UTH,G,185,19,0,Baylor,Fr *,United States,2023
+17,Jalen Hood-Schifino,LAL,PG,215,20,0,Indiana,Fr *,United States,2023
+18,"Jaime Jaquez, Jr.",MIA,GF,225,22,0,UCLA,Sr *,United States,2023
+19,Brandin Podziemski,GOS,G,205,20,0,Santa Clara,So *,United States,2023
+20,Cam Whitmore,HOU,F,230,18,0,Villanova,Fr *,United States,2023
+21,Noah Clowney,BRK,F,210,18,0,Alabama,Fr *,United States,2023
+22,Dariq Whitehead,BRK,F,220,18,0,Duke,Fr *,United States,2023
+23,Kris Murray,POR,F,210,22,0,Iowa,Jr *,United States,2023
+24,Olivier-Maxence Prosper,SAC,F,230,20,0,Marquette,Jr *,Canada,2023
+25,Marcus Sasser,MEM,G,195,22,0,Houston,Sr *,United States,2023
+26,Ben Sheppard,IND,G,190,21,0,Belmont,Sr *,United States,2023
+27,"Nick Smith, Jr.",CHA,G,185,19,0,Arkansas,Fr *,United States,2023
+28,Brice Sensabaugh,UTH,F,235,19,0,Ohio State,Fr *,United States,2023
+29,Julian Strawther,IND,GF,205,21,0,Gonzaga,Jr *,United States / Puerto Rico,2023
+30,Kobe Brown,LAC,GF,250,23,0,Missouri,Sr *,United States,2023
+31,James Nnaji,DET,C,250,18,0,FC Barcelona II (Spain),2004 DOB *,Nigeria,2023
+32,Jalen Pickett,IND,F,202,23,0,Penn State,Sr,United States,2023
+33,Leonard Miller,SAN,F,210,19,0,NBA G League Ignite,2003 DOB,Canada,2023
+34,Colby Jones,CHA,GF,207,21,0,Xavier,Jr *,United States,2023
+35,Julian Phillips,BOS,F,198,19,0,Tennessee,Fr *,United States,2023
+36,"Andre Jackson, Jr.",ORL,G,209,21,0,UConn,Jr *,United States,2023
+37,Hunter Tyson,OKC,SF,215,23,0,Clemson,Sr,United States,2023
+38,Jordan Walsh,SAC,F,205,19,0,Arkansas,Fr *,United States,2023
+39,Mouhamed Gueye,CHA,F,210,20,0,Washington State,So *,Senegal,2023
+40,Maxwell Lewis,DEN,SF,195,20,0,Pepperdine,So *,United States,2023
+41,Amari Bailey,CHA,G,185,19,0,UCLA,Fr *,United States,2023
+42,Tristan Vukcevic,WAS,F,220,20,0,KK Partizan (Serbia),2003 DOB *,Italy / Serbia,2023
+43,Rayan Rupert,POR,G,185,19,0,New Zealand (New Zealand),2004 DOB *,France,2023
+44,Sidy Cissoko,SAN,GF,200,19,0,NBA G League Ignite,2004 DOB,France,2023
+45,G.G. Jackson,MEM,PF,210,18,0,South Carolina,Fr *,United States,2023
+46,Seth Lundy,ATL,GF,220,23,0,Penn State,Sr *,United States,2023
+47,Mojave King,LAL,G,195,21,0,NBA G League Ignite,2002 DOB,New Zealand,2023
+48,Jordan Miller,LAC,G,194,23,0,Miami (FL),Sr,United States,2023
+49,Emoni Bates,CLE,SF,170,19,0,Eastern Michigan,So *,United States,2023
+50,Keyontae Johnson,OKC,F,230,23,0,Kansas State,Sr *,United States,2023
+51,Jalen Wilson,BRK,F,220,22,0,Kansas,Jr *,United States,2023
+52,Toumani Camara,PHX,SF,226,23,0,Dayton,Sr *,Belgium,2023
+53,Jaylen Clark,MIN,G,205,21,0,UCLA,Jr *,United States,2023
+54,Jalen Slawson,SAC,F,215,23,0,Furman,Sr,United States,2023
+55,Isaiah Wong,IND,G,185,22,0,Miami (FL),Sr *,United States,2023
+56,Tarik Biberovic,MEM,G,218,22,0,Fenerbahce Beko (Turkey),2001 DOB,Bosnia and Herzegovina,2023
+57,Trayce Jackson-Davis,WAS,F,245,23,0,Indiana,Sr *,United States,2023
+58,Chris Livingston,MIL,F,220,19,0,Kentucky,Fr *,United States,2023
